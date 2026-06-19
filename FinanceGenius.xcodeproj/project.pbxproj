@@ -14,6 +14,8 @@
 		2B7469962FE5C9EA00EA5AF9 /* FinanceGeniusTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7469952FE5C9EA00EA5AF9 /* FinanceGeniusTests.swift */; };
 		2B7469A02FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B74699F2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift */; };
 		2B7469A22FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7469A12FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift */; };
+		69f83d9408a442a1859056eeca70f6fc /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = c1421c32e6f648f5807fe42ec36e1f1e /* PersistenceController.swift */; };
+		8b736fd0fa3549eca4b39bbc406e74a1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80400af20dd44d488b16ef4cb324a320 /* Models.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,6 +47,8 @@
 		2B74699B2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanceGeniusUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B74699F2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceGeniusUITests.swift; sourceTree = "<group>"; };
 		2B7469A12FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceGeniusUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		c1421c32e6f648f5807fe42ec36e1f1e /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		80400af20dd44d488b16ef4cb324a320 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,6 +104,8 @@
 				2B7469872FE5C9EA00EA5AF9 /* Assets.xcassets */,
 				2B7469892FE5C9EA00EA5AF9 /* FinanceGenius.entitlements */,
 				2B74698A2FE5C9EA00EA5AF9 /* Preview Content */,
+				c1421c32e6f648f5807fe42ec36e1f1e /* PersistenceController.swift */,
+				80400af20dd44d488b16ef4cb324a320 /* Models.swift */,
 			);
 			path = FinanceGenius;
 			sourceTree = "<group>";
@@ -261,6 +267,8 @@
 			files = (
 				2B7469862FE5C9E800EA5AF9 /* ContentView.swift in Sources */,
 				2B7469842FE5C9E800EA5AF9 /* FinanceGeniusApp.swift in Sources */,
+				69f83d9408a442a1859056eeca70f6fc /* PersistenceController.swift in Sources */,
+				8b736fd0fa3549eca4b39bbc406e74a1 /* Models.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

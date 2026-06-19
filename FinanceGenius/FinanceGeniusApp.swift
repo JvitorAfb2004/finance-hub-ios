@@ -2,16 +2,17 @@
 //  FinanceGeniusApp.swift
 //  FinanceGenius
 //
-//  Created by Joao Vitor on 19/06/26.
-//
 
 import SwiftUI
 
 @main
 struct FinanceGeniusApp: App {
+    let persistenceController = PersistenceController.shared
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }
 }
