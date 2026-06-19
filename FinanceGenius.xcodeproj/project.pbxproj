@@ -16,6 +16,9 @@
 		2B7469A22FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7469A12FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift */; };
 		69f83d9408a442a1859056eeca70f6fc /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = c1421c32e6f648f5807fe42ec36e1f1e /* PersistenceController.swift */; };
 		8b736fd0fa3549eca4b39bbc406e74a1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80400af20dd44d488b16ef4cb324a320 /* Models.swift */; };
+		b4fa0a90f69e4eac9ae3530b4fd04568 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0004c02aaf0e44dd8443e74abe22261f /* AppColors.swift */; };
+		6830b4bf9235403b9c3094c87a58d5a2 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = a3cf4773deac499284b7c001257a869d /* Formatters.swift */; };
+		5a0f96d7cb51485d8573fea746da64df /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = f06ece00f49649238feddb6594d72af1 /* SharedComponents.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +52,9 @@
 		2B7469A12FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceGeniusUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		c1421c32e6f648f5807fe42ec36e1f1e /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
 		80400af20dd44d488b16ef4cb324a320 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		0004c02aaf0e44dd8443e74abe22261f /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		a3cf4773deac499284b7c001257a869d /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		f06ece00f49649238feddb6594d72af1 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,6 +112,9 @@
 				2B74698A2FE5C9EA00EA5AF9 /* Preview Content */,
 				c1421c32e6f648f5807fe42ec36e1f1e /* PersistenceController.swift */,
 				80400af20dd44d488b16ef4cb324a320 /* Models.swift */,
+				0004c02aaf0e44dd8443e74abe22261f /* AppColors.swift */,
+				a3cf4773deac499284b7c001257a869d /* Formatters.swift */,
+				f06ece00f49649238feddb6594d72af1 /* SharedComponents.swift */,
 			);
 			path = FinanceGenius;
 			sourceTree = "<group>";
@@ -269,6 +278,9 @@
 				2B7469842FE5C9E800EA5AF9 /* FinanceGeniusApp.swift in Sources */,
 				69f83d9408a442a1859056eeca70f6fc /* PersistenceController.swift in Sources */,
 				8b736fd0fa3549eca4b39bbc406e74a1 /* Models.swift in Sources */,
+				b4fa0a90f69e4eac9ae3530b4fd04568 /* AppColors.swift in Sources */,
+				6830b4bf9235403b9c3094c87a58d5a2 /* Formatters.swift in Sources */,
+				5a0f96d7cb51485d8573fea746da64df /* SharedComponents.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
