@@ -52,7 +52,7 @@ struct FixedMonthlyView: View {
                 }
             }
             .sheet(isPresented: $showAddModal) {
-                TransactionModalView(isPresented: $showAddModal)
+                TransactionModalView(isPresented: $showAddModal, transaction: nil)
             }
         }
     }
@@ -72,7 +72,6 @@ struct FixedMonthlyView: View {
         if let candidate = calendar.date(from: components), candidate >= now.startOfDay {
             return candidate
         }
-
         components.month = currentMonth + 1
         return calendar.date(from: components) ?? now
     }

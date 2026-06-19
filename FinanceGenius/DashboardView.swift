@@ -9,25 +9,36 @@ import Charts
 
 struct DashboardView: View {
     @Environment(\.managedObjectContext) private var viewContext
+    @EnvironmentObject private var appState: AppState
+    @AppStorage("user_name") private var userName = ""
 
-    // Current month transactions
     @FetchRequest(
-        sortDescriptors: [SortDescriptor(\.date, order: .reverse)],
-        predicate: NSPredicate(format: "date >= %@ AND date <= %@",
-                               argumentArray: [Date().startOfMonth, Date().endOfMonth])
-    ) private var monthTransactions: FetchedResults<Transaction>
+        sortDescriptors: [SortDescriptor(\.date, order: .reverse)]
+    ) private var allTransactions: FetchedResults<Transaction>
 
     @FetchRequest(sortDescriptors: [SortDescriptor(\.createdAt, order: .reverse)])
     private var limits: FetchedResults<SpendingLimit>
 
     let calendar = Calendar.current
 
+    private var monthStart: Date {
+        appState.selectedMonth.startOfMonth
+    }
+
+    private var monthEnd: Date {
+        appState.selectedMonth.endOfMonth
+    }
+
+    private var monthTransactions: [Transaction] {
+        allTransactions.filter { $0.date >= monthStart && $0.date <= monthEnd }
+    }
+
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
-                    // Header
-                    headerView
+                    // Header with month switcher
+                    monthHeaderView
 
                     // Metrics Grid
                     LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
@@ -114,6 +125,43 @@ struct DashboardView: View {
         }
     }
 
+    // MARK: - Month Header
+
+    private var monthHeaderView: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text("Olá, \(userName.isEmpty ? "" : userName)")
+                .font(.title2)
+                .fontWeight(.bold)
+                .foregroundColor(.textPrimary)
+
+            HStack(spacing: 12) {
+                Button(action: { appState.previousMonth() }) {
+                    Image(systemName: "chevron.left")
+                        .font(.caption)
+                        .foregroundColor(.brandPrimary)
+                }
+
+                Text(AppFormatters.formatMonthYear(appState.selectedMonth))
+                    .font(.subheadline)
+                    .fontWeight(.semibold)
+                    .foregroundColor(.textSecondary)
+
+                Button(action: { appState.nextMonth() }) {
+                    Image(systemName: "chevron.right")
+                        .font(.caption)
+                        .foregroundColor(.brandPrimary)
+                }
+
+                if !calendar.isDate(appState.selectedMonth, equalTo: Date(), toGranularity: .month) {
+                    Button("Hoje") { appState.resetToCurrentMonth() }
+                        .font(.caption)
+                        .foregroundColor(.brandPrimary)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
     // MARK: - Computed Values
 
     private var totalIncome: Double {
@@ -135,16 +183,16 @@ struct DashboardView: View {
     }
 
     private var monthlyChartData: [(month: Date, monthLabel: String, income: Double, expense: Double)] {
-        let now = Date()
+        let now = appState.selectedMonth
         var result: [(Date, String, Double, Double)] = []
         for i in (0..<6).reversed() {
             if let month = calendar.date(byAdding: .month, value: -i, to: now) {
                 let start = month.startOfMonth
                 let end = month.endOfMonth
-                let income = monthTransactions
+                let income = allTransactions
                     .filter { $0.type == "income" && $0.status == "paid" && $0.date >= start && $0.date <= end }
                     .reduce(0) { $0 + $1.amount }
-                let expense = monthTransactions
+                let expense = allTransactions
                     .filter { $0.type == "expense" && $0.status == "paid" && $0.date >= start && $0.date <= end }
                     .reduce(0) { $0 + $1.amount }
                 let label = AppFormatters.monthName.string(from: month).capitalized
@@ -152,19 +200,6 @@ struct DashboardView: View {
             }
         }
         return result
-    }
-
-    private var headerView: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text("Olá!")
-                .font(.title2)
-                .fontWeight(.bold)
-                .foregroundColor(.textPrimary)
-            Text(AppFormatters.formatMonthYear(Date()))
-                .font(.subheadline)
-                .foregroundColor(.textSecondary)
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     private func limitAlertRow(_ limit: SpendingLimit) -> some View {
@@ -203,7 +238,7 @@ struct DashboardView: View {
                 title: "Transações Recentes",
                 actionLabel: "Ver todas"
             ) {
-                // Will navigate to transactions tab
+                appState.goToTab(1)
             }
 
             let recent = Array(monthTransactions.prefix(5))
@@ -233,5 +268,6 @@ struct DashboardView_Previews: PreviewProvider {
     static var previews: some View {
         DashboardView()
             .environment(\.managedObjectContext, PersistenceController.shared.container.viewContext)
+            .environmentObject(AppState())
     }
 }

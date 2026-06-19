@@ -7,7 +7,7 @@ import SwiftUI
 
 struct SettingsView: View {
     @AppStorage("notifications_enabled") private var notificationsEnabled = true
-    @AppStorage("currency_symbol") private var currencySymbol = "BRL"
+    @State private var showCategories = false
 
     var body: some View {
         NavigationStack {
@@ -16,12 +16,14 @@ struct SettingsView: View {
                     Toggle(isOn: $notificationsEnabled) {
                         Label("Notificações", systemImage: "bell")
                     }
+                }
 
-                    Picker(selection: $currencySymbol) {
-                        Text("BRL (R$)").tag("BRL")
-                        Text("USD ($)").tag("USD")
+                Section("Dados") {
+                    Button {
+                        showCategories = true
                     } label: {
-                        Label("Moeda", systemImage: "dollarsign")
+                        Label("Categorias", systemImage: "tag")
+                            .foregroundColor(.textPrimary)
                     }
                 }
 
@@ -38,11 +40,20 @@ struct SettingsView: View {
                         Text("FinanceGenius")
                             .foregroundColor(.textSecondary)
                     }
+                    HStack {
+                        Text("Moeda")
+                        Spacer()
+                        Text("BRL (R$)")
+                            .foregroundColor(.textSecondary)
+                    }
                 }
             }
             .navigationTitle("Ajustes")
             .scrollContentBackground(.hidden)
             .background(Color.appBackground)
+            .sheet(isPresented: $showCategories) {
+                CategoriesView()
+            }
         }
     }
 }
