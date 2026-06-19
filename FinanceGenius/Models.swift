@@ -39,6 +39,7 @@ class Category: NSManagedObject {
 
 @objc(SpendingLimit)
 class SpendingLimit: NSManagedObject {
+
     @NSManaged var id: UUID
     @NSManaged var name: String
     @NSManaged var amount: Double
@@ -74,3 +75,6 @@ class SalesTarget: NSManagedObject {
     @NSManaged var targetAmount: Double
     @NSManaged var createdAt: Date
 }
+
+extension SpendingLimit: Identifiable {}
+extension FinancialGoal: Identifiable {}
