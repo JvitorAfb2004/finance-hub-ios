@@ -22,6 +22,8 @@ struct PersistenceController {
         }
         container.viewContext.automaticallyMergesChangesFromParent = true
         container.viewContext.mergePolicy = NSMergeByPropertyObjectTrumpMergePolicy
+
+        seedDefaultCategories(context: container.viewContext)
     }
 
     // MARK: - Programmatic Core Data Model
@@ -88,8 +90,8 @@ struct PersistenceController {
             ("name", NSAttributeType.stringAttributeType, false),
             ("amount", NSAttributeType.doubleAttributeType, false),
             ("category", NSAttributeType.stringAttributeType, true),
-            ("month", NSAttributeType.integer16AttributeType, true),
-            ("year", NSAttributeType.integer16AttributeType, true),
+            ("month", NSAttributeType.integer16AttributeType, false),
+            ("year", NSAttributeType.integer16AttributeType, false),
             ("createdAt", NSAttributeType.dateAttributeType, false),
         ] {
             let attr = NSAttributeDescription()
