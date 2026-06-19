@@ -5,12 +5,6 @@
 
 import SwiftUI
 
-struct TransactionsView: View {
-    var body: some View {
-        Text("Transações")
-    }
-}
-
 struct FixedMonthlyView: View {
     var body: some View {
         Text("Recorrentes")

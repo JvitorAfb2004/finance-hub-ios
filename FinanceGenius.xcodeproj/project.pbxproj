@@ -22,6 +22,8 @@
 		2a850510a9684b1fbd33de7683dd20f5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0c7ae624ebe5446aa1f7134ae4836a7d /* SettingsView.swift */; };
 		9886706036244c809c4470ef0cb8b175 /* ViewStubs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2d6716bf111e49e9b5f8012f0231c14f /* ViewStubs.swift */; };
 		b633f009d7024a6f984b07d560764998 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20e67d5b293c4a0a9cabc7e9c9e740c5 /* DashboardView.swift */; };
+		07b8e08af0df47b6aac169129ec97439 /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3803c86264c84a019ebbb999a7c8e493 /* TransactionsView.swift */; };
+		9ae7303cfc4d4efcb4ffbcd23b34ae3f /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15e4eda6707243e9b531a22963f23b29 /* CalendarView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -61,6 +63,8 @@
 		0c7ae624ebe5446aa1f7134ae4836a7d /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		2d6716bf111e49e9b5f8012f0231c14f /* ViewStubs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewStubs.swift; sourceTree = "<group>"; };
 		20e67d5b293c4a0a9cabc7e9c9e740c5 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3803c86264c84a019ebbb999a7c8e493 /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsView.swift; sourceTree = "<group>"; };
+		15e4eda6707243e9b531a22963f23b29 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -124,6 +128,8 @@
 				0c7ae624ebe5446aa1f7134ae4836a7d /* SettingsView.swift */,
 				2d6716bf111e49e9b5f8012f0231c14f /* ViewStubs.swift */,
 				20e67d5b293c4a0a9cabc7e9c9e740c5 /* DashboardView.swift */,
+				3803c86264c84a019ebbb999a7c8e493 /* TransactionsView.swift */,
+				15e4eda6707243e9b531a22963f23b29 /* CalendarView.swift */,
 			);
 			path = FinanceGenius;
 			sourceTree = "<group>";
@@ -293,6 +299,8 @@
 				2a850510a9684b1fbd33de7683dd20f5 /* SettingsView.swift in Sources */,
 				9886706036244c809c4470ef0cb8b175 /* ViewStubs.swift in Sources */,
 				b633f009d7024a6f984b07d560764998 /* DashboardView.swift in Sources */,
+				07b8e08af0df47b6aac169129ec97439 /* TransactionsView.swift in Sources */,
+				9ae7303cfc4d4efcb4ffbcd23b34ae3f /* CalendarView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
