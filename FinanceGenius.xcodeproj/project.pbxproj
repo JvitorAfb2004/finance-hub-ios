@@ -1,0 +1,617 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2B7469842FE5C9E800EA5AF9 /* FinanceGeniusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7469832FE5C9E800EA5AF9 /* FinanceGeniusApp.swift */; };
+		2B7469862FE5C9E800EA5AF9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7469852FE5C9E800EA5AF9 /* ContentView.swift */; };
+		2B7469882FE5C9EA00EA5AF9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B7469872FE5C9EA00EA5AF9 /* Assets.xcassets */; };
+		2B74698C2FE5C9EA00EA5AF9 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B74698B2FE5C9EA00EA5AF9 /* Preview Assets.xcassets */; };
+		2B7469962FE5C9EA00EA5AF9 /* FinanceGeniusTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7469952FE5C9EA00EA5AF9 /* FinanceGeniusTests.swift */; };
+		2B7469A02FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B74699F2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift */; };
+		2B7469A22FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7469A12FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B7469922FE5C9EA00EA5AF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B7469782FE5C9E800EA5AF9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B74697F2FE5C9E800EA5AF9;
+			remoteInfo = FinanceGenius;
+		};
+		2B74699C2FE5C9EA00EA5AF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B7469782FE5C9E800EA5AF9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B74697F2FE5C9E800EA5AF9;
+			remoteInfo = FinanceGenius;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2B7469802FE5C9E800EA5AF9 /* FinanceGenius.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinanceGenius.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B7469832FE5C9E800EA5AF9 /* FinanceGeniusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceGeniusApp.swift; sourceTree = "<group>"; };
+		2B7469852FE5C9E800EA5AF9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2B7469872FE5C9EA00EA5AF9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2B7469892FE5C9EA00EA5AF9 /* FinanceGenius.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FinanceGenius.entitlements; sourceTree = "<group>"; };
+		2B74698B2FE5C9EA00EA5AF9 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		2B7469912FE5C9EA00EA5AF9 /* FinanceGeniusTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanceGeniusTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B7469952FE5C9EA00EA5AF9 /* FinanceGeniusTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceGeniusTests.swift; sourceTree = "<group>"; };
+		2B74699B2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanceGeniusUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B74699F2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceGeniusUITests.swift; sourceTree = "<group>"; };
+		2B7469A12FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceGeniusUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B74697D2FE5C9E800EA5AF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B74698E2FE5C9EA00EA5AF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B7469982FE5C9EA00EA5AF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B7469772FE5C9E800EA5AF9 = {
+			isa = PBXGroup;
+			children = (
+				2B7469822FE5C9E800EA5AF9 /* FinanceGenius */,
+				2B7469942FE5C9EA00EA5AF9 /* FinanceGeniusTests */,
+				2B74699E2FE5C9EA00EA5AF9 /* FinanceGeniusUITests */,
+				2B7469812FE5C9E800EA5AF9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2B7469812FE5C9E800EA5AF9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2B7469802FE5C9E800EA5AF9 /* FinanceGenius.app */,
+				2B7469912FE5C9EA00EA5AF9 /* FinanceGeniusTests.xctest */,
+				2B74699B2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2B7469822FE5C9E800EA5AF9 /* FinanceGenius */ = {
+			isa = PBXGroup;
+			children = (
+				2B7469832FE5C9E800EA5AF9 /* FinanceGeniusApp.swift */,
+				2B7469852FE5C9E800EA5AF9 /* ContentView.swift */,
+				2B7469872FE5C9EA00EA5AF9 /* Assets.xcassets */,
+				2B7469892FE5C9EA00EA5AF9 /* FinanceGenius.entitlements */,
+				2B74698A2FE5C9EA00EA5AF9 /* Preview Content */,
+			);
+			path = FinanceGenius;
+			sourceTree = "<group>";
+		};
+		2B74698A2FE5C9EA00EA5AF9 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				2B74698B2FE5C9EA00EA5AF9 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		2B7469942FE5C9EA00EA5AF9 /* FinanceGeniusTests */ = {
+			isa = PBXGroup;
+			children = (
+				2B7469952FE5C9EA00EA5AF9 /* FinanceGeniusTests.swift */,
+			);
+			path = FinanceGeniusTests;
+			sourceTree = "<group>";
+		};
+		2B74699E2FE5C9EA00EA5AF9 /* FinanceGeniusUITests */ = {
+			isa = PBXGroup;
+			children = (
+				2B74699F2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift */,
+				2B7469A12FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift */,
+			);
+			path = FinanceGeniusUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2B74697F2FE5C9E800EA5AF9 /* FinanceGenius */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B7469A52FE5C9EA00EA5AF9 /* Build configuration list for PBXNativeTarget "FinanceGenius" */;
+			buildPhases = (
+				2B74697C2FE5C9E800EA5AF9 /* Sources */,
+				2B74697D2FE5C9E800EA5AF9 /* Frameworks */,
+				2B74697E2FE5C9E800EA5AF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FinanceGenius;
+			productName = FinanceGenius;
+			productReference = 2B7469802FE5C9E800EA5AF9 /* FinanceGenius.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2B7469902FE5C9EA00EA5AF9 /* FinanceGeniusTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B7469A82FE5C9EA00EA5AF9 /* Build configuration list for PBXNativeTarget "FinanceGeniusTests" */;
+			buildPhases = (
+				2B74698D2FE5C9EA00EA5AF9 /* Sources */,
+				2B74698E2FE5C9EA00EA5AF9 /* Frameworks */,
+				2B74698F2FE5C9EA00EA5AF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B7469932FE5C9EA00EA5AF9 /* PBXTargetDependency */,
+			);
+			name = FinanceGeniusTests;
+			productName = FinanceGeniusTests;
+			productReference = 2B7469912FE5C9EA00EA5AF9 /* FinanceGeniusTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2B74699A2FE5C9EA00EA5AF9 /* FinanceGeniusUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B7469AB2FE5C9EA00EA5AF9 /* Build configuration list for PBXNativeTarget "FinanceGeniusUITests" */;
+			buildPhases = (
+				2B7469972FE5C9EA00EA5AF9 /* Sources */,
+				2B7469982FE5C9EA00EA5AF9 /* Frameworks */,
+				2B7469992FE5C9EA00EA5AF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B74699D2FE5C9EA00EA5AF9 /* PBXTargetDependency */,
+			);
+			name = FinanceGeniusUITests;
+			productName = FinanceGeniusUITests;
+			productReference = 2B74699B2FE5C9EA00EA5AF9 /* FinanceGeniusUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B7469782FE5C9E800EA5AF9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					2B74697F2FE5C9E800EA5AF9 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					2B7469902FE5C9EA00EA5AF9 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 2B74697F2FE5C9E800EA5AF9;
+					};
+					2B74699A2FE5C9EA00EA5AF9 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 2B74697F2FE5C9E800EA5AF9;
+					};
+				};
+			};
+			buildConfigurationList = 2B74697B2FE5C9E800EA5AF9 /* Build configuration list for PBXProject "FinanceGenius" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B7469772FE5C9E800EA5AF9;
+			productRefGroup = 2B7469812FE5C9E800EA5AF9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2B74697F2FE5C9E800EA5AF9 /* FinanceGenius */,
+				2B7469902FE5C9EA00EA5AF9 /* FinanceGeniusTests */,
+				2B74699A2FE5C9EA00EA5AF9 /* FinanceGeniusUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2B74697E2FE5C9E800EA5AF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B74698C2FE5C9EA00EA5AF9 /* Preview Assets.xcassets in Resources */,
+				2B7469882FE5C9EA00EA5AF9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B74698F2FE5C9EA00EA5AF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B7469992FE5C9EA00EA5AF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B74697C2FE5C9E800EA5AF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B7469862FE5C9E800EA5AF9 /* ContentView.swift in Sources */,
+				2B7469842FE5C9E800EA5AF9 /* FinanceGeniusApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B74698D2FE5C9EA00EA5AF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B7469962FE5C9EA00EA5AF9 /* FinanceGeniusTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B7469972FE5C9EA00EA5AF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B7469A22FE5C9EA00EA5AF9 /* FinanceGeniusUITestsLaunchTests.swift in Sources */,
+				2B7469A02FE5C9EA00EA5AF9 /* FinanceGeniusUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2B7469932FE5C9EA00EA5AF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B74697F2FE5C9E800EA5AF9 /* FinanceGenius */;
+			targetProxy = 2B7469922FE5C9EA00EA5AF9 /* PBXContainerItemProxy */;
+		};
+		2B74699D2FE5C9EA00EA5AF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B74697F2FE5C9E800EA5AF9 /* FinanceGenius */;
+			targetProxy = 2B74699C2FE5C9EA00EA5AF9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2B7469A32FE5C9EA00EA5AF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2B7469A42FE5C9EA00EA5AF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		2B7469A62FE5C9EA00EA5AF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FinanceGenius/FinanceGenius.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FinanceGenius/Preview Content\"";
+				DEVELOPMENT_TEAM = X9ZYDHXDPV;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jvitorafb.FinanceGenius;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2B7469A72FE5C9EA00EA5AF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FinanceGenius/FinanceGenius.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FinanceGenius/Preview Content\"";
+				DEVELOPMENT_TEAM = X9ZYDHXDPV;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jvitorafb.FinanceGenius;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2B7469A92FE5C9EA00EA5AF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9ZYDHXDPV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jvitorafb.FinanceGeniusTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinanceGenius.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinanceGenius";
+			};
+			name = Debug;
+		};
+		2B7469AA2FE5C9EA00EA5AF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9ZYDHXDPV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jvitorafb.FinanceGeniusTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinanceGenius.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinanceGenius";
+			};
+			name = Release;
+		};
+		2B7469AC2FE5C9EA00EA5AF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9ZYDHXDPV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jvitorafb.FinanceGeniusUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinanceGenius;
+			};
+			name = Debug;
+		};
+		2B7469AD2FE5C9EA00EA5AF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9ZYDHXDPV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jvitorafb.FinanceGeniusUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinanceGenius;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B74697B2FE5C9E800EA5AF9 /* Build configuration list for PBXProject "FinanceGenius" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B7469A32FE5C9EA00EA5AF9 /* Debug */,
+				2B7469A42FE5C9EA00EA5AF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B7469A52FE5C9EA00EA5AF9 /* Build configuration list for PBXNativeTarget "FinanceGenius" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B7469A62FE5C9EA00EA5AF9 /* Debug */,
+				2B7469A72FE5C9EA00EA5AF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B7469A82FE5C9EA00EA5AF9 /* Build configuration list for PBXNativeTarget "FinanceGeniusTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B7469A92FE5C9EA00EA5AF9 /* Debug */,
+				2B7469AA2FE5C9EA00EA5AF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B7469AB2FE5C9EA00EA5AF9 /* Build configuration list for PBXNativeTarget "FinanceGeniusUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B7469AC2FE5C9EA00EA5AF9 /* Debug */,
+				2B7469AD2FE5C9EA00EA5AF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2B7469782FE5C9E800EA5AF9 /* Project object */;
+}
