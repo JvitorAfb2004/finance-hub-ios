@@ -24,6 +24,7 @@
 		b633f009d7024a6f984b07d560764998 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20e67d5b293c4a0a9cabc7e9c9e740c5 /* DashboardView.swift */; };
 		07b8e08af0df47b6aac169129ec97439 /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3803c86264c84a019ebbb999a7c8e493 /* TransactionsView.swift */; };
 		9ae7303cfc4d4efcb4ffbcd23b34ae3f /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15e4eda6707243e9b531a22963f23b29 /* CalendarView.swift */; };
+		c1a6a1f81cbc4213b6bc6460badfdb6b /* FixedMonthlyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32b217d24b03483ea18ec73ae3350530 /* FixedMonthlyView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -65,6 +66,7 @@
 		20e67d5b293c4a0a9cabc7e9c9e740c5 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		3803c86264c84a019ebbb999a7c8e493 /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsView.swift; sourceTree = "<group>"; };
 		15e4eda6707243e9b531a22963f23b29 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		32b217d24b03483ea18ec73ae3350530 /* FixedMonthlyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixedMonthlyView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -130,6 +132,7 @@
 				20e67d5b293c4a0a9cabc7e9c9e740c5 /* DashboardView.swift */,
 				3803c86264c84a019ebbb999a7c8e493 /* TransactionsView.swift */,
 				15e4eda6707243e9b531a22963f23b29 /* CalendarView.swift */,
+				32b217d24b03483ea18ec73ae3350530 /* FixedMonthlyView.swift */,
 			);
 			path = FinanceGenius;
 			sourceTree = "<group>";
@@ -301,6 +304,7 @@
 				b633f009d7024a6f984b07d560764998 /* DashboardView.swift in Sources */,
 				07b8e08af0df47b6aac169129ec97439 /* TransactionsView.swift in Sources */,
 				9ae7303cfc4d4efcb4ffbcd23b34ae3f /* CalendarView.swift in Sources */,
+				c1a6a1f81cbc4213b6bc6460badfdb6b /* FixedMonthlyView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
