@@ -22,7 +22,7 @@ struct TransactionsView: View {
     var filteredTransactions: [Transaction] {
         allTransactions.filter { tx in
             let matchesSearch = searchText.isEmpty ||
-                tx.title.localizedCaseInsensitiveContains(searchText)
+                (tx.title ?? "").localizedCaseInsensitiveContains(searchText)
             let matchesType = filterType == nil || tx.type == filterType
             return matchesSearch && matchesType
         }
