@@ -13,18 +13,18 @@ struct DashboardView: View {
 
 struct TransactionsView: View {
     var body: some View {
-        Text("Transactions")
+        Text("Transações")
     }
 }
 
 struct FixedMonthlyView: View {
     var body: some View {
-        Text("Fixed Monthly")
+        Text("Recorrentes")
     }
 }
 
 struct PlanningView: View {
     var body: some View {
-        Text("Planning")
+        Text("Planejamento")
     }
 }
